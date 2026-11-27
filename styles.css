@@ -441,7 +441,7 @@ em { font-style: italic; }
   position: absolute; left: 0; right: 0; top: 0; z-index: 3; pointer-events: none;
   grid-row: auto; grid-column: auto; margin: 0; /* misurato rispetto all'apertura intera, non alla riga */
   color: transparent; -webkit-text-stroke: clamp(1.5px, 0.15vw, 2.5px) #fff; mix-blend-mode: difference;
-  -webkit-mask-image: url("assets/ritratto-ritaglio.webp"); mask-image: url("assets/ritratto-ritaglio.webp");
+  -webkit-mask-image: url("assets/ritratto-ritaglio.webp?v=20261127c"); mask-image: url("assets/ritratto-ritaglio.webp?v=20261127c");
   -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
   -webkit-mask-size: 0 0; mask-size: 0 0; /* finché lo script non lo allinea, non si vede */
 }
