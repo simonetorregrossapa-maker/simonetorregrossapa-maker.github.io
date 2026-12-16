@@ -174,6 +174,7 @@
     var lenis = null;
     if (window.Lenis) {
       lenis = new window.Lenis({ lerp: 0.1 });
+      window.__lenis = lenis;
       lenis.on("scroll", ST.update);
       g.ticker.add(function (t) { lenis.raf(t * 1000); });
       g.ticker.lagSmoothing(0);

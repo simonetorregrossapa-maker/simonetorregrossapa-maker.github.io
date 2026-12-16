@@ -30,4 +30,32 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://torregrossadev.com/servizi/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/prodotti/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/chi-sono/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/blog/promemoria-whatsapp-automatici/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/blog/gestionale-su-misura-o-in-abbonamento/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://torregrossadev.com/blog/prenotazioni-dirette-casa-vacanze-booking/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
 </urlset>

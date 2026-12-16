@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" />
-  <link rel="stylesheet" href="../styles.css?v=20261115" />
+  <link rel="stylesheet" href="../styles.css?v=20261216b" />
   <link rel="stylesheet" href="../servizi.css?v=20261115" />
   <link rel="preload" as="image" href="../assets/sistemi/helm-oggi.jpg" />
   <script>document.documentElement.classList.add("js");</script>
@@ -161,14 +161,30 @@
 <body>
   <a class="skip" href="#main">Salta al contenuto</a>
 
-  <header class="top" id="barra">
+<header class="top" id="barra">
     <a class="brand" href="../" aria-label="Simone Torregrossa, torna alla home"><span class="brand-c" aria-hidden="true">©</span> Simone Torregrossa</a>
-    <nav class="top-nav" aria-label="Sezioni della pagina">
-      <a class="hide-mob" href="#cosa">Cosa costruisco</a>
-      <a class="hide-mob" href="#domande">Domande</a>
+    <nav class="top-nav" aria-label="Menu">
+      <a class="voce-nav" href="../#lavori">Lavori</a>
+      <a class="voce-nav" href="../servizi/" aria-current="page">Servizi</a>
+      <a class="voce-nav" href="../prodotti/">Prodotti</a>
+      <a class="voce-nav" href="../chi-sono/">Chi sono</a>
+      <a class="voce-nav" href="../blog/">Blog</a>
       <a class="top-cta" href="#contatti">Scrivimi</a>
+      <button class="top-menu" type="button" aria-expanded="false" aria-controls="menu-mob">Menu</button>
     </nav>
   </header>
+
+  <div class="menu-mob" id="menu-mob" hidden>
+    <nav class="menu-mob-voci" aria-label="Menu">
+      <a href="../">Home</a>
+      <a href="../servizi/" aria-current="page">Servizi</a>
+      <a href="../prodotti/">Prodotti</a>
+      <a href="../chi-sono/">Chi sono</a>
+      <a href="../blog/">Blog</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <p class="menu-mob-piede"><a href="https://wa.me/393922127087" target="_blank" rel="noopener">WhatsApp +39 392 212 7087</a><a href="mailto:simone.torregrossa.pa@gmail.com">simone.torregrossa.pa@gmail.com</a></p>
+  </div>
 
   <main id="main">
     <section class="ap" aria-labelledby="ap-titolo">
@@ -357,6 +373,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="../servizi.js?v=20261115" defer></script>
+  <script src="../servizi.js?v=20261216b" defer></script>
+  <script src="../comune.js?v=20261216b" defer></script>
 </body>
 </html>

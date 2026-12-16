@@ -35,6 +35,7 @@
   /* Scorrimento morbido, come nella home */
   if (window.Lenis) {
     var lenis = new window.Lenis({ lerp: 0.11, anchors: { offset: -70 } });
+    window.__lenis = lenis;
     lenis.on("scroll", ST.update);
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);

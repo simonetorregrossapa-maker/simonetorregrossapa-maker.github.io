@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=20261127c" />
+  <link rel="stylesheet" href="styles.css?v=20261216b" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
@@ -86,13 +86,28 @@
 
   <header class="top" id="barra">
     <a class="brand" href="#top" aria-label="Simone Torregrossa, torna su"><span class="brand-c" aria-hidden="true">©</span> Simone Torregrossa</a>
-    <nav class="top-nav" aria-label="Sezioni">
-      <a class="hide-mob" href="#helm">Helm</a>
-      <a class="hide-mob" href="#lavori">Lavori</a>
-      <a class="hide-mob" href="#come">Come lavoro</a>
+    <nav class="top-nav" aria-label="Menu">
+      <a class="voce-nav" href="#lavori">Lavori</a>
+      <a class="voce-nav" href="servizi/">Servizi</a>
+      <a class="voce-nav" href="prodotti/">Prodotti</a>
+      <a class="voce-nav" href="chi-sono/">Chi sono</a>
+      <a class="voce-nav" href="blog/">Blog</a>
       <a class="top-cta" href="#contatti">Scrivimi</a>
+      <button class="top-menu" type="button" aria-expanded="false" aria-controls="menu-mob">Menu</button>
     </nav>
   </header>
+
+  <div class="menu-mob" id="menu-mob" hidden>
+    <nav class="menu-mob-voci" aria-label="Menu">
+      <a href="./">Home</a>
+      <a href="servizi/">Servizi</a>
+      <a href="prodotti/">Prodotti</a>
+      <a href="chi-sono/">Chi sono</a>
+      <a href="blog/">Blog</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <p class="menu-mob-piede"><a href="https://wa.me/393922127087" target="_blank" rel="noopener">WhatsApp +39 392 212 7087</a><a href="mailto:simone.torregrossa.pa@gmail.com">simone.torregrossa.pa@gmail.com</a></p>
+  </div>
 
   <main id="main">
     <!-- 1. Apertura: il nome enorme scorre DIETRO il ritratto ritagliato, ruolo e luogo agli angoli -->
@@ -187,8 +202,44 @@
         <p class="accende">Sono Simone, sviluppatore full stack. Costruisco software su misura e automazioni che lavorano da sole, dal database all'interfaccia. E resto anche dopo la consegna.</p>
         <div class="dichiara-giu">
           <p>Lavoro per aziende e attività che vogliono un gestionale, le prenotazioni online o i messaggi WhatsApp che partono da soli. E per agenzie e studi, anche sotto il loro nome: il cliente resta loro. La cifra è sempre fissa, detta prima di partire.</p>
-          <p>Valuto anche un posto in squadra come sviluppatore full stack, da remoto o in sede a Palermo.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- 4b. Cosa faccio: tre colonne ordinate, come la sezione servizi di armonia.io -->
+    <section class="cosa-faccio" id="servizi" aria-labelledby="cf-titolo">
+      <div class="wrap">
+        <div class="cf-testa">
+          <div>
+            <p class="pillola">Servizi</p>
+            <h2 class="titolo" id="cf-titolo">Cosa <em>faccio</em>.</h2>
+          </div>
+          <p class="cf-lede">Software che toglie il lavoro fatto a mano: il pannello per chi decide, i messaggi che partono da soli, le prenotazioni che arrivano dal sito.</p>
+        </div>
+        <div class="cf-colonne" data-sale>
+          <article class="cf-col">
+            <p class="cf-n">01</p>
+            <h3><a href="gestionale-su-misura/">Gestionali su misura</a></h3>
+            <p class="cf-cosa">Clienti, appuntamenti, lavori, preventivi e incassi in un posto solo, costruito sul tuo modo di lavorare.</p>
+            <ul class="cf-lista"><li>La giornata del titolare</li><li>Preventivi e richiami</li><li>Lavori divisi in fasi</li><li>Accessi per ogni ruolo</li><li>Documenti letti da soli</li><li>I clienti che hai già</li></ul>
+            <a class="cf-vai" href="gestionale-su-misura/">Scopri il gestionale <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="cf-col">
+            <p class="cf-n">02</p>
+            <h3><a href="automazioni-whatsapp/">Automazioni WhatsApp</a></h3>
+            <p class="cf-cosa">Il cliente scrive e gli risponde subito qualcuno, con i tuoi orari, i tuoi listini e la tua agenda.</p>
+            <ul class="cf-lista"><li>Risposte ai clienti</li><li>Appuntamenti negli orari liberi</li><li>Vocali capiti</li><li>Promemoria con i tasti</li><li>Preventivi in chat</li><li>Email a ogni passo</li></ul>
+            <a class="cf-vai" href="automazioni-whatsapp/">Scopri le automazioni <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="cf-col">
+            <p class="cf-n">03</p>
+            <h3><a href="sistema-prenotazione-online/">Prenotazioni online</a></h3>
+            <p class="cf-cosa">Il cliente sceglie da solo giorno e ora liberi, dal tuo sito e a qualunque ora. Anche per case vacanze, insieme a Booking.</p>
+            <ul class="cf-lista"><li>Prenotazione dal sito</li><li>Conferma e disdetta</li><li>Promemoria del giorno prima</li><li>Lista d'attesa</li><li>Un calendario con Booking</li><li>Prenotazioni da WhatsApp</li></ul>
+            <a class="cf-vai" href="sistema-prenotazione-online/">Scopri le prenotazioni <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <a class="freccia" href="servizi/">Tutti i servizi e come lavoro <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -262,7 +313,7 @@
     <section class="lavori" id="lavori" aria-labelledby="lavori-title">
       <div class="wrap">
         <p class="etichetta">Lavori</p>
-        <h2 class="titolo" id="lavori-title">Per un cliente, e <em>per provare</em>.</h2>
+        <h2 class="titolo" id="lavori-title">Quello che ho <em>costruito</em>.</h2>
 
         <div class="indice">
           <div class="finestra" aria-hidden="true">
@@ -430,15 +481,6 @@
         </div>
       </div>
 
-      <div class="wrap cosa">
-        <h3 class="cosa-titolo">Cosa costruisco</h3>
-        <ul class="svc-list">
-          <li class="svc"><h4><a href="gestionale-su-misura/">Applicazioni web e gestionali</a></h4><p>Aree riservate, dashboard e pannelli, con accessi separati per ogni utente o azienda.</p><p class="svc-tools">React · Next.js · TypeScript</p></li>
-          <li class="svc"><h4><a href="automazioni-whatsapp/">Automazioni e WhatsApp</a></h4><p>Messaggi, email e promemoria che partono da soli al momento giusto. Risposte ai clienti e vocali trascritti.</p><p class="svc-tools">WhatsApp API di Meta · Resend · Twilio</p></li>
-          <li class="svc"><h4>Backend, API e database</h4><p>PostgreSQL con permessi riga per riga, API, funzioni server e lavori che girano a orario.</p><p class="svc-tools">Node.js · Supabase · PostgreSQL</p></li>
-          <li class="svc"><h4>Integrazioni e intelligenza artificiale</h4><p>Booking, Meta e servizi email collegati tra loro. Modelli AI che scrivono, classificano e trascrivono dentro il prodotto.</p><p class="svc-tools">API Anthropic · Gemini · Whisper · iCal</p></li>
-        </ul>
-      </div>
     </section>
 
     <!-- 8. Chiusura: la chiamata grande, i contatti, il modulo e gli strumenti che scorrono -->
@@ -451,6 +493,7 @@
         <p class="contact-lede">Cosa ti serve e per quando, in due righe. Ti rispondo con un primo parere entro un giorno lavorativo.</p>
         <div class="contact-grid">
           <ul class="contact-pills">
+            <li><a class="pill" href="https://wa.me/393922127087" target="_blank" rel="noopener">WhatsApp +39 392 212 7087</a></li>
             <li><a class="pill" href="mailto:simone.torregrossa.pa@gmail.com">simone.torregrossa.pa@gmail.com</a></li>
             <li><a class="pill" href="https://www.linkedin.com/in/simonetorregrossa1234" target="_blank" rel="noopener">LinkedIn</a></li>
             <li><a class="pill" href="https://github.com/simonetorregrossapa-maker" target="_blank" rel="noopener">GitHub</a></li>
@@ -497,6 +540,7 @@
 
       <footer class="foot wrap">
         <div><span class="foot-k">Edizione</span><span>2026 ©</span></div>
+        <div><span class="foot-k">Pagine</span><a href="servizi/">Servizi</a><a href="prodotti/">Prodotti</a><a href="chi-sono/">Chi sono</a><a href="blog/">Blog</a></div>
         <div><span class="foot-k">Servizi</span><a href="gestionale-su-misura/">Gestionale su misura</a><a href="automazioni-whatsapp/">Automazioni WhatsApp</a><a href="sistema-prenotazione-online/">Sistema di prenotazione online</a></div>
         <div><span class="foot-k">Case vacanze e B&amp;B</span><a href="case-vacanze/">Prenotazioni dirette dal tuo sito</a></div>
       </footer>
@@ -506,6 +550,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="script.js?v=20261031d" defer></script>
+  <script src="script.js?v=20261216b" defer></script>
+  <script src="comune.js?v=20261216b" defer></script>
 </body>
 </html>
