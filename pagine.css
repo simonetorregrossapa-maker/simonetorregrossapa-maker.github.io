@@ -136,8 +136,8 @@
 .fase:nth-child(4) .fase-barra i { background: var(--blu); }
 .fase:nth-child(5) .fase-barra i { background: #fff; }
 .fase-st {
-  position: absolute; left: 5px; top: 5px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
-  background: var(--ink); color: #fff; font: 600 9.5px/1 var(--sans); letter-spacing: 0.02em;
+  position: absolute; left: 4px; top: 4px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ink); color: #fff; font: 600 11px/1 var(--sans); letter-spacing: 0.02em;
 }
 .fase p:last-child { max-width: 36ch; color: rgba(255, 255, 255, 0.84); font-size: 18px; line-height: 1.6; }
 /* Col movimento (pagine.js): la pista scorre di lato, le barre si riempiono una dopo l'altra */

@@ -282,7 +282,7 @@
       var tappe = g.utils.toArray(".tappa");
       var punti = g.utils.toArray(".punto");
       if (!tappe.length) return;
-      g.set(tappe.slice(1), { opacity: 0.35 });
+      g.set(tappe.slice(1), { opacity: 0.5 });
       g.set(punti.slice(1), { scale: 0.5, opacity: 0.4 });
       var tl = g.timeline({
         scrollTrigger: { trigger: ".binario-palco", start: "center center", end: "+=110%", pin: true, scrub: 0.5 }
