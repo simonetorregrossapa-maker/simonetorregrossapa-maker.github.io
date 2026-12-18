@@ -167,6 +167,7 @@
 .prodotto-scuro { background: var(--ink); color: #fff; }
 .prodotto-grande { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
 .prodotto-vista { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
+.prodotti-griglia > .prodotto:not(.prodotto-grande) .prodotto-vista { aspect-ratio: 4 / 3; }
 .prodotto-grande .prodotto-vista { aspect-ratio: auto; min-height: clamp(340px, 36vw, 520px); }
 .prodotto-schermo {
   position: absolute; left: 9%; top: 13%; width: 112%; border-radius: 12px; overflow: hidden;
@@ -200,34 +201,25 @@
   .prodotto-vai:hover svg { transform: translate(2px, -2px); }
 }
 /* La mini applicazione (dashboard) e il terminale (montaggio video) */
-.prodotto-vista-app, .prodotto-vista-term { display: grid; place-items: center; padding: 8% 9%; }
-.mini-app { width: 100%; max-width: 440px; display: grid; gap: 10px; font-size: 14.5px; }
-.mini-campo { padding: 11px 14px; border-radius: 12px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line-2); white-space: nowrap; overflow: hidden; }
-.mini-scheda { padding: 12px 14px; border-radius: 12px; background: var(--bg); box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 16px 30px -22px rgba(16, 24, 40, 0.4); }
-.mini-risposta { box-shadow: inset 0 0 0 1px #c9d6fb, 0 16px 30px -22px rgba(16, 24, 40, 0.4); }
-.mini-tipo { font: 500 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--blu); }
-.mini-cosa { margin-top: 3px; font-weight: 600; }
-.mini-nota { margin-top: 2px; font-size: 13px; color: var(--ink-3); }
-.mini-campo + .mini-scheda + .mini-campo { margin-top: 8px; }
-.mini-term {
-  width: 100%; margin: 0; padding: 22px 24px; border-radius: 14px; background: #0b111d; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
-  font: 400 13.5px/1.75 var(--mono); color: rgba(255, 255, 255, 0.72); white-space: pre-wrap; overflow: hidden;
+/* Le vetrine animate (vetrine.css): una cornice che esce dal fondo della scheda */
+.vt-cornice {
+  position: absolute; left: 6%; right: 6%; top: 11%; bottom: -2%; border-radius: 14px 14px 0 0; overflow: hidden;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.1), 0 40px 80px -36px rgba(16, 24, 40, 0.55);
+  transition: transform 700ms var(--ease-out);
 }
-.mt-riga { display: block; }
-.mt-cmd { color: #fff; }
-.mt-cmd b { color: var(--blu-chiaro); font-weight: 500; }
-.mt-ok { color: #6ee7a8; }
-/* Col movimento: il testo si scrive e le righe escono una alla volta quando la scheda entra */
-.is-anima .mini-scritto { clip-path: inset(0 100% 0 0); }
-.is-anima .mini-scheda { opacity: 0; transform: translateY(10px); }
-.is-anima .mt-riga { opacity: 0; transform: translateX(-6px); }
-.is-anima.is-in .mini-scritto { clip-path: inset(0 0 0 0); transition: clip-path 1100ms steps(28, end) var(--d, 0ms); }
-.is-anima.is-in .mini-scheda { opacity: 1; transform: none; transition: opacity 500ms ease var(--d, 0ms), transform 600ms var(--ease-out) var(--d, 0ms); }
-.is-anima.is-in .mt-riga { opacity: 1; transform: none; transition: opacity 300ms ease var(--d, 0ms), transform 400ms var(--ease-out) var(--d, 0ms); }
+.prodotto-scuro .vt-cornice { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 40px 80px -30px rgba(0, 0, 0, 0.7); }
+.vt-etichetta { position: absolute; left: 6%; top: 4.2%; font: 500 12px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.prodotto-scuro .vt-etichetta { color: rgba(255, 255, 255, 0.55); }
+.prodotto-rovescio { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+.prodotto-rovescio .prodotto-vista { order: 2; }
+@media (hover: hover) and (pointer: fine) {
+  .prodotto:hover .vt-cornice { transform: translateY(-8px); }
+}
 @media (max-width: 900px) {
   .prodotti-griglia { grid-template-columns: 1fr; }
   .prodotto-grande { grid-template-columns: 1fr; }
   .prodotto-grande .prodotto-vista { min-height: 0; aspect-ratio: 4 / 3; }
+  .prodotto-rovescio .prodotto-vista { order: 0; }
 }
 @media (max-width: 520px) { .prodotto-testa { flex-direction: column-reverse; gap: 12px; } }
 

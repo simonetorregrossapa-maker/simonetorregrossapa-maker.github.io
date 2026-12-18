@@ -372,27 +372,9 @@
           .to(a, { autoAlpha: 0, y: 8, duration: 0.3, stagger: 0.06, ease: "power2.out" }, 9.8)
           .to(p, { y: 0, duration: 1.6, ease: "power3.inOut" }, 10);
       },
-      video: function (s, tl) {
-        var r = s.querySelectorAll(".t-riga");
-        tl.set(r, { autoAlpha: 0 })
-          .fromTo(r[0], { autoAlpha: 1, clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.1, ease: "steps(22)" }, 0.4);
-        for (var i = 1; i < r.length; i++) {
-          tl.fromTo(r[i], { autoAlpha: 0, x: -6 }, { autoAlpha: 1, x: 0, duration: 0.35, ease: "power2.out" }, 1.4 + i * 0.75);
-        }
-        tl.to(r, { autoAlpha: 0, duration: 0.3, ease: "power2.out" }, "+=2.6");
-      },
-      dashboard: function (s, tl) {
-        var t = s.querySelectorAll(".app-scritto"), f = s.querySelectorAll(".app-campo");
-        var salvato = s.querySelector(".app-salvato"), risposta = s.querySelector(".app-risposta");
-        tl.set([salvato, risposta, f[1]], { autoAlpha: 0 })
-          .fromTo(t[0], { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 2.2, ease: "steps(40)" }, 0.4)
-          .fromTo(salvato, { autoAlpha: 0, y: 10, scale: 0.97 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "power3.out" }, 3)
-          .to(f[1], { autoAlpha: 1, duration: 0.3 }, 4)
-          .fromTo(t[1], { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.3, ease: "steps(26)" }, 4.2)
-          .fromTo(risposta, { autoAlpha: 0, y: 10, scale: 0.97 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "power3.out" }, 5.9)
-          .to([salvato, risposta, f[1]], { autoAlpha: 0, duration: 0.35, ease: "power2.out" }, 9.4)
-          .set(t, { clipPath: "inset(0 100% 0 0)" });
-      }
+      /* Montaggio video e dashboard: i registi stanno in vetrine.js, come in prodotti/ */
+      video: function (s, tl) { if (window.Vetrine) window.Vetrine.video(s, tl); },
+      dashboard: function (s, tl) { if (window.Vetrine) window.Vetrine.dash(s, tl); }
     };
     /* Le pagine dei siti scorrono giù e tornano su */
     var scorre = function (s, tl) {
@@ -403,7 +385,7 @@
     };
 
     var gira = function (nome) {
-      if (film) { film.kill(); film = null; }
+      if (film) { film.progress(0).kill(); film = null; }
       if (!anima) return;
       var s = scene[nome];
       film = g.timeline({ repeat: -1, repeatDelay: 0.4, paused: !inVista });

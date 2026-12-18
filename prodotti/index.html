@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Prodotti: Helm e gli strumenti che ho costruito | Simone Torregrossa</title>
-  <meta name="description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico." />
+  <meta name="description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico, CRM commerciale, recensioni e QR." />
   <meta name="author" content="Simone Torregrossa" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#EEF1F5" />
@@ -13,22 +13,23 @@
   <meta property="og:locale" content="it_IT" />
   <meta property="og:site_name" content="Simone Torregrossa" />
   <meta property="og:title" content="Prodotti: Helm e gli strumenti che ho costruito | Simone Torregrossa" />
-  <meta property="og:description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico." />
+  <meta property="og:description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico, CRM commerciale, recensioni e QR." />
   <meta property="og:url" content="https://torregrossadev.com/prodotti/" />
   <meta property="og:image" content="https://torregrossadev.com/assets/og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Prodotti: Helm e gli strumenti che ho costruito | Simone Torregrossa" />
-  <meta name="twitter:description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico." />
+  <meta name="twitter:description" content="Helm, il gestionale con l&#x27;assistente WhatsApp per chi lavora sul campo, e gli strumenti che ho costruito: calcolatore RAL, dashboard personale, montaggio video automatico, CRM commerciale, recensioni e QR." />
   <meta name="twitter:image" content="https://torregrossadev.com/assets/og-cover.png" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" />
-  <link rel="stylesheet" href="../styles.css?v=20261216b" />
-  <link rel="stylesheet" href="../servizi.css?v=20261216b" />
-  <link rel="stylesheet" href="../pagine.css?v=20261216b" />
+  <link rel="stylesheet" href="../styles.css?v=20261218a" />
+  <link rel="stylesheet" href="../servizi.css?v=20261218a" />
+  <link rel="stylesheet" href="../pagine.css?v=20261218a" />
+  <link rel="stylesheet" href="../vetrine.css?v=20261218a" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
 {
@@ -80,6 +81,28 @@
       "@type": "SoftwareApplication",
       "name": "Montaggio video automatico",
       "applicationCategory": "MultimediaApplication",
+      "author": {
+        "@type": "Person",
+        "@id": "https://torregrossadev.com/#simone",
+        "name": "Simone Torregrossa",
+        "url": "https://torregrossadev.com/"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "CRM commerciale",
+      "applicationCategory": "BusinessApplication",
+      "author": {
+        "@type": "Person",
+        "@id": "https://torregrossadev.com/#simone",
+        "name": "Simone Torregrossa",
+        "url": "https://torregrossadev.com/"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Generatore di recensioni e QR",
+      "applicationCategory": "BusinessApplication",
       "author": {
         "@type": "Person",
         "@id": "https://torregrossadev.com/#simone",
@@ -176,15 +199,33 @@
           </div>
         </article>
 
-        <article class="prodotto">
-          <div class="prodotto-vista prodotto-vista-app" data-scopri>
-            <div class="mini-app" aria-hidden="true">
-              <p class="mini-campo"><span class="mini-scritto" data-scrivi>Richiamare Luca martedì per il preventivo</span></p>
-              <div class="mini-scheda"><p class="mini-tipo">Richiamo</p><p class="mini-cosa">Luca · preventivo</p><p class="mini-nota">martedì</p></div>
-              <p class="mini-campo"><span class="mini-scritto" data-scrivi>Quando devo richiamare Luca?</span></p>
-              <div class="mini-scheda mini-risposta"><p class="mini-cosa">Martedì, per il preventivo.</p><p class="mini-nota">Fonte: il tuo appunto di oggi</p></div>
-            </div>
-          </div>
+        <article class="prodotto" id="dashboard">
+          <div class="prodotto-vista prodotto-vista-vt" data-scopri><p class="vt-etichetta">Dati di esempio</p><div class="vt-cornice"><div class="vt vt-dash" data-vetrina="dash" aria-hidden="true"><div class="vt-in">
+  <div class="vd-lato"><span class="vd-logo">S</span><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+  <div class="vd-main">
+    <div class="vd-testa">
+      <div><p class="vd-data">Giovedì 18 dicembre</p><p class="vd-ciao">Buongiorno, <em>Simone</em></p></div>
+      <p class="vd-campo"><b>+</b><span class="vd-scritto">Richiamare Luca martedì per il preventivo</span></p>
+    </div>
+    <div class="vd-kpi">
+      <div class="vd-k"><p class="vd-kt">Entrate di dicembre</p><p class="vd-kn"><b data-n="2480" data-euro>2.480</b> <small>€</small></p><div class="vd-barre"><i style="--h:0.34"></i><i style="--h:0.52"></i><i style="--h:0.41"></i><i style="--h:0.63"></i><i style="--h:0.48"></i><i style="--h:0.72"></i><i style="--h:0.58"></i><i style="--h:0.81"></i><i style="--h:0.66"></i><i style="--h:0.92"></i></div></div>
+      <div class="vd-k"><p class="vd-kt">Richiami da fare</p><p class="vd-kn"><span class="vt-due"><span class="vt-a">3</span><span class="vt-b">4</span></span></p><p class="vd-kx"><i></i><i></i><i></i><span>il primo alle 10:30</span></p></div>
+      <div class="vd-k vd-k-blu"><p class="vd-kt">Appuntamenti</p><p class="vd-kn"><b data-n="5">5</b></p><p class="vd-kx">3 fatti, 2 oggi</p>
+        <svg class="vd-anello" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" /><circle class="vd-anello-su" cx="18" cy="18" r="15" /></svg></div>
+    </div>
+    <div class="vd-sotto">
+      <div class="vd-pan"><p class="vd-pt">Da fare <span>oggi</span></p>
+        <ul class="vd-lista">
+          <li class="vd-nuovo"><span class="vd-spunta"></span><span class="vd-testo">Richiamare Luca per il preventivo</span><span class="vd-chip vd-chip-blu">mar</span></li>
+          <li class="vd-fatto"><span class="vd-spunta"><b class="vd-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></b></span><span class="vd-testo">Fattura a Studio Ferri<i class="vd-taglio"></i></span><span class="vd-chip">oggi</span></li>
+          <li class="vd-fatto"><span class="vd-spunta"><b class="vd-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></b></span><span class="vd-testo">Rinnovare il dominio<i class="vd-taglio"></i></span><span class="vd-chip">oggi</span></li>
+          <li><span class="vd-spunta"></span><span class="vd-testo">Pagare l'F24</span><span class="vd-chip">lun</span></li>
+        </ul>
+      </div>
+      <div class="vd-pan vd-sett"><p class="vd-pt">Settimana <span>dic</span></p><div class="vd-giorni"><div class="vd-g"><p>Lun 15</p><span class="vd-ev" style="--d:6">Dentista</span></div><div class="vd-g"><p>Mar 16</p><span class="vd-ev" style="--d:5">Call Studio Ferri</span><span class="vd-ev vd-ev-g" style="--d:4">Palestra</span></div><div class="vd-g"><p>Mer 17</p><span class="vd-ev" style="--d:7">Consegna sito</span></div><div class="vd-g is-oggi"><p>Gio 18</p><span class="vd-ev" style="--d:4.5">Richiamo Luca</span><span class="vd-ev vd-ev-g" style="--d:4">Fattura</span></div><div class="vd-g"><p>Ven 19</p><span class="vd-ev vd-ev-g" style="--d:5">Cena</span></div></div></div>
+    </div>
+  </div>
+</div></div></div></div>
           <div class="prodotto-info">
             <div class="prodotto-testa">
               <div><h2 class="prodotto-nome">Dashboard personale</h2><p class="prodotto-sotto">Contatti, richiami, calendario e conti</p></div>
@@ -192,17 +233,32 @@
             </div>
             <p class="prodotto-cosa">Un pannello solo per le cose di tutti i giorni. Accetta appunti scritti in italiano normale e quando ritrova un'informazione dice da dove viene.</p>
             <ul class="prodotto-per">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scrivi l'appunto, lui lo mette al suo posto</li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Next.js, Supabase e API Anthropic</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Codice aperto su GitHub</li>
             </ul>
-            <div class="prodotto-link"><a class="prodotto-vai" href="https://github.com/simonetorregrossapa-maker/personalos" target="_blank" rel="noopener">Guarda il codice <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+            <div class="prodotto-link"><a class="prodotto-vai" href="https://wa.me/393922127087" target="_blank" rel="noopener">Chiedimi una demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </article>
 
-        <article class="prodotto prodotto-scuro">
-          <div class="prodotto-vista prodotto-vista-term" data-scopri>
-            <pre class="mini-term" aria-hidden="true"><span class="mt-riga mt-cmd"><b>$</b> ./monta.sh girato.mov</span><span class="mt-riga">→ trascrivo con Whisper, parola per parola</span><span class="mt-riga">→ trovo silenzi, ripartenze ed esitazioni</span><span class="mt-riga">→ tengo la ripresa buona delle frasi rifatte</span><span class="mt-riga">→ scrivo e stampo i sottotitoli</span><span class="mt-riga">→ elenco i punti da riascoltare</span><span class="mt-riga mt-ok">✓ girato_PRONTO.mp4</span></pre>
-          </div>
+        <article class="prodotto prodotto-scuro" id="montaggio-video">
+          <div class="prodotto-vista prodotto-vista-vt" data-scopri><p class="vt-etichetta">Un video vero</p><div class="vt-cornice"><div class="vt vt-video" data-vetrina="video" aria-hidden="true"><div class="vt-in">
+  <div class="vv-alto">
+    <div class="vv-quadro">
+      <span class="vv-testa"></span><span class="vv-spalle"></span>
+      <p class="vv-file">helm_generico.mov</p><p class="vv-tempo">00:24</p>
+      <p class="vv-sub"><span>è un martedì qualunque,</span><span>lei è impegnato nel suo lavoro</span><span>e le scrive un cliente<br>che ha una perdita</span></p>
+    </div>
+    <div class="vv-numeri">
+      <div class="vv-num"><p class="vv-k">Girato</p><p class="vv-n">8:20</p></div>
+      <div class="vv-num vv-num-blu"><p class="vv-k">Video finito</p><p class="vv-n"><b class="vv-fin" data-da="500" data-a="252">4:12</b></p></div>
+      <div class="vv-num"><p class="vv-k">Pezzi tenuti</p><p class="vv-n">35</p></div>
+    </div>
+  </div>
+  <div class="vv-tracce">
+    <p class="vv-et">Girato</p><div class="vv-traccia vv-grezza"><i class="vv-p" style="--a:3.583;--l:2.542"></i><i class="vv-p" style="--a:6.685;--l:1.391"></i><i class="vv-p" style="--a:8.527;--l:2.792"></i><i class="vv-p" style="--a:12.160;--l:2.342"></i><i class="vv-p" style="--a:15.322;--l:0.931"></i><i class="vv-p" style="--a:17.934;--l:1.221"></i><i class="vv-p" style="--a:21.974;--l:0.845"></i><i class="vv-p" style="--a:25.861;--l:0.540"></i><i class="vv-p" style="--a:28.263;--l:0.260"></i><i class="vv-p" style="--a:29.023;--l:0.320"></i><i class="vv-p" style="--a:32.126;--l:0.791"></i><i class="vv-p" style="--a:33.343;--l:0.805"></i><i class="vv-p" style="--a:35.208;--l:2.882"></i><i class="vv-p" style="--a:39.211;--l:1.621"></i><i class="vv-p" style="--a:41.313;--l:1.882"></i><i class="vv-p" style="--a:43.995;--l:2.142"></i><i class="vv-p" style="--a:49.019;--l:3.223"></i><i class="vv-p" style="--a:52.602;--l:3.963"></i><i class="vv-p" style="--a:58.303;--l:1.785"></i><i class="vv-p" style="--a:60.969;--l:0.881"></i><i class="vv-p" style="--a:62.150;--l:1.841"></i><i class="vv-p" style="--a:64.331;--l:0.380"></i><i class="vv-p" style="--a:65.833;--l:0.540"></i><i class="vv-p" style="--a:66.693;--l:0.701"></i><i class="vv-p" style="--a:67.734;--l:4.113"></i><i class="vv-p" style="--a:72.138;--l:0.260"></i><i class="vv-p" style="--a:73.179;--l:0.520"></i><i class="vv-p" style="--a:74.279;--l:0.460"></i><i class="vv-p" style="--a:74.840;--l:0.480"></i><i class="vv-p" style="--a:76.593;--l:0.969"></i><i class="vv-p" style="--a:78.163;--l:1.191"></i><i class="vv-p" style="--a:80.174;--l:0.530"></i><i class="vv-p" style="--a:81.425;--l:1.261"></i><i class="vv-p" style="--a:83.207;--l:1.391"></i><i class="vv-p" style="--a:90.252;--l:2.662"></i><i class="vv-s" data-a="0.00" style="--a:0.000;--l:3.583"></i><i class="vv-s" data-a="6.12" style="--a:6.125;--l:0.560"></i><i class="vv-s" data-a="8.08" style="--a:8.076;--l:0.450"></i><i class="vv-s" data-a="11.32" style="--a:11.319;--l:0.841"></i><i class="vv-s" data-a="14.50" style="--a:14.502;--l:0.821"></i><i class="vv-s" data-a="16.25" style="--a:16.253;--l:1.681"></i><i class="vv-s" data-a="19.16" style="--a:19.155;--l:2.818"></i><i class="vv-s" data-a="22.82" style="--a:22.818;--l:3.042"></i><i class="vv-s" data-a="26.40" style="--a:26.401;--l:1.861"></i><i class="vv-s" data-a="28.52" style="--a:28.523;--l:0.500"></i><i class="vv-s" data-a="29.34" style="--a:29.343;--l:2.782"></i><i class="vv-s" data-a="32.92" style="--a:32.916;--l:0.426"></i><i class="vv-s" data-a="34.15" style="--a:34.147;--l:1.061"></i><i class="vv-s" data-a="38.09" style="--a:38.090;--l:1.121"></i><i class="vv-s" data-a="40.83" style="--a:40.833;--l:0.480"></i><i class="vv-s" data-a="43.20" style="--a:43.195;--l:0.801"></i><i class="vv-s" data-a="46.14" style="--a:46.137;--l:2.882"></i><i class="vv-s" data-a="52.24" style="--a:52.242;--l:0.360"></i><i class="vv-s" data-a="56.56" style="--a:56.565;--l:1.737"></i><i class="vv-s" data-a="60.09" style="--a:60.088;--l:0.881"></i><i class="vv-s" data-a="61.85" style="--a:61.849;--l:0.300"></i><i class="vv-s" data-a="63.99" style="--a:63.991;--l:0.340"></i><i class="vv-s" data-a="64.71" style="--a:64.712;--l:1.121"></i><i class="vv-s" data-a="66.37" style="--a:66.373;--l:0.320"></i><i class="vv-s" data-a="67.39" style="--a:67.394;--l:0.340"></i><i class="vv-s" data-a="71.85" style="--a:71.847;--l:0.290"></i><i class="vv-s" data-a="72.40" style="--a:72.398;--l:0.781"></i><i class="vv-s" data-a="73.70" style="--a:73.699;--l:0.580"></i><i class="vv-s" data-a="75.32" style="--a:75.320;--l:1.273"></i><i class="vv-s" data-a="77.56" style="--a:77.562;--l:0.600"></i><i class="vv-s" data-a="79.35" style="--a:79.353;--l:0.821"></i><i class="vv-s" data-a="80.70" style="--a:80.705;--l:0.340"></i><i class="vv-s" data-a="81.05" style="--a:81.045;--l:0.380"></i><i class="vv-s" data-a="82.69" style="--a:82.686;--l:0.520"></i><i class="vv-s" data-a="84.60" style="--a:84.598;--l:5.655"></i><i class="vv-s" data-a="92.91" style="--a:92.914;--l:7.086"></i><i class="vv-giunta" style="--a:81.045"></i><span class="vv-testina"></span></div>
+    <p class="vv-et">Finito</p><div class="vv-traccia vv-finale"><i class="vv-p" data-da="3.583" style="--a:0.000;--l:2.542"></i><i class="vv-p" data-da="6.685" style="--a:2.542;--l:1.391"></i><i class="vv-p" data-da="8.527" style="--a:3.933;--l:2.792"></i><i class="vv-p" data-da="12.160" style="--a:6.725;--l:2.342"></i><i class="vv-p" data-da="15.322" style="--a:9.067;--l:0.931"></i><i class="vv-p" data-da="17.934" style="--a:9.998;--l:1.221"></i><i class="vv-p" data-da="21.974" style="--a:11.219;--l:0.845"></i><i class="vv-p" data-da="25.861" style="--a:12.064;--l:0.540"></i><i class="vv-p" data-da="28.263" style="--a:12.604;--l:0.260"></i><i class="vv-p" data-da="29.023" style="--a:12.864;--l:0.320"></i><i class="vv-p" data-da="32.126" style="--a:13.185;--l:0.791"></i><i class="vv-p" data-da="33.343" style="--a:13.975;--l:0.805"></i><i class="vv-p" data-da="35.208" style="--a:14.780;--l:2.882"></i><i class="vv-p" data-da="39.211" style="--a:17.662;--l:1.621"></i><i class="vv-p" data-da="41.313" style="--a:19.283;--l:1.882"></i><i class="vv-p" data-da="43.995" style="--a:21.165;--l:2.142"></i><i class="vv-p" data-da="49.019" style="--a:23.307;--l:3.223"></i><i class="vv-p" data-da="52.602" style="--a:26.529;--l:3.963"></i><i class="vv-p" data-da="58.303" style="--a:30.492;--l:1.785"></i><i class="vv-p" data-da="60.969" style="--a:32.278;--l:0.881"></i><i class="vv-p" data-da="62.150" style="--a:33.159;--l:1.841"></i><i class="vv-p" data-da="64.331" style="--a:35.000;--l:0.380"></i><i class="vv-p" data-da="65.833" style="--a:35.380;--l:0.540"></i><i class="vv-p" data-da="66.693" style="--a:35.921;--l:0.701"></i><i class="vv-p" data-da="67.734" style="--a:36.621;--l:4.113"></i><i class="vv-p" data-da="72.138" style="--a:40.735;--l:0.260"></i><i class="vv-p" data-da="73.179" style="--a:40.995;--l:0.520"></i><i class="vv-p" data-da="74.279" style="--a:41.515;--l:0.460"></i><i class="vv-p" data-da="81.425" style="--a:41.976;--l:1.261"></i><i class="vv-p" data-da="83.207" style="--a:43.237;--l:1.391"></i><i class="vv-p" data-da="90.252" style="--a:44.628;--l:2.662"></i><i class="vv-p" data-da="74.840" style="--a:47.290;--l:0.480"></i><i class="vv-p" data-da="76.593" style="--a:47.770;--l:0.969"></i><i class="vv-p" data-da="78.163" style="--a:48.739;--l:1.191"></i><i class="vv-p" data-da="80.174" style="--a:49.930;--l:0.530"></i></div>
+  </div>
+</div></div></div></div>
           <div class="prodotto-info">
             <div class="prodotto-testa">
               <div><h2 class="prodotto-nome">Montaggio video</h2><p class="prodotto-sotto">Dal girato al video pronto</p></div>
@@ -210,10 +266,63 @@
             </div>
             <p class="prodotto-cosa">Prende un video girato senza tagli e restituisce un MP4 più corto e sottotitolato. Toglie pause, ripartenze ed esitazioni e segnala i punti da riascoltare.</p>
             <ul class="prodotto-per">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 minuti e 20 di girato diventano 4 minuti e 12</li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Python, FFmpeg e Whisper</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Codice aperto su GitHub</li>
             </ul>
-            <div class="prodotto-link"><a class="prodotto-vai" href="https://github.com/simonetorregrossapa-maker/video-tool" target="_blank" rel="noopener">Guarda il codice <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+            <div class="prodotto-link"><a class="prodotto-vai" href="https://wa.me/393922127087" target="_blank" rel="noopener">Chiedimi una demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="prodotto prodotto-celeste" id="crm">
+          <div class="prodotto-vista prodotto-vista-vt" data-scopri><p class="vt-etichetta">Dati di esempio</p><div class="vt-cornice"><div class="vt vt-crm" data-vetrina="crm" aria-hidden="true"><div class="vt-in">
+  <div class="vc-testa"><p class="vc-tit">Trattative</p><p class="vc-tot">In corso <b>18.400 €</b></p><span class="vc-bott">Importa CSV</span></div>
+  <div class="vc-colonne"><div class="vc-col"><p class="vc-ch"><span><b style="background:#9db6ff"></b>Nuovi</span><i><span class="vt-due"><span class="vt-a">3</span><span class="vt-b">3</span></span></i></p><div class="vc-sch"><p class="vc-nome">Ottica Bianchi</p><p class="vc-pross">Primo messaggio</p><p class="vc-val">1.200 €</p></div><div class="vc-sch"><p class="vc-nome">Hotel Il Molo</p><p class="vc-pross">Richiamo · lun</p><p class="vc-val">4.800 €</p></div><div class="vc-sch"><p class="vc-nome">Bar Centrale</p><p class="vc-pross">Primo messaggio</p><p class="vc-val">600 €</p></div></div><div class="vc-col"><p class="vc-ch"><span><b style="background:#2453e6"></b>Contattati</span><i><span class="vt-due"><span class="vt-a">3</span><span class="vt-b">2</span></span></i></p><div class="vc-sch vc-va"><span class="vc-ombra"></span><p class="vc-nome">Termoidraulica Greco</p><p class="vc-pross"><span class="vt-due"><span class="vt-a">Richiamo · <em>oggi</em></span><span class="vt-b">Preventivo inviato</span></span></p><p class="vc-val">3.400 €</p></div><div class="vc-sch"><p class="vc-nome">Studio Ferri</p><p class="vc-pross">Richiamo · gio</p><p class="vc-val">2.100 €</p></div><div class="vc-sch"><p class="vc-nome">Elettro Sud</p><p class="vc-pross">Attesa risposta</p><p class="vc-val">1.900 €</p></div></div><div class="vc-col"><p class="vc-ch"><span><b style="background:#f5a524"></b>Preventivo</span><i><span class="vt-due"><span class="vt-a">1</span><span class="vt-b">2</span></span></i></p><div class="vc-sch"><p class="vc-nome">Palestra Apex</p><p class="vc-pross">Scade · ven</p><p class="vc-val">2.700 €</p></div><div class="vc-posto"></div></div><div class="vc-col"><p class="vc-ch"><span><b style="background:#12b76a"></b>Chiusi</span><i><span class="vt-due"><span class="vt-a">2</span><span class="vt-b">2</span></span></i></p><div class="vc-sch"><p class="vc-nome">B&amp;B Mondello</p><p class="vc-pross">Firmato</p><p class="vc-val">1.500 €</p></div><div class="vc-sch"><p class="vc-nome">Centro Aurora</p><p class="vc-pross">Firmato</p><p class="vc-val">2.200 €</p></div></div></div>
+  <div class="vc-msg"><p class="vc-msg-k">Messaggio pronto</p><p class="vc-msg-t"><span class="vc-scritto">Buongiorno, le mando il preventivo per la manutenzione. Resto a disposizione per qualsiasi dubbio.</span></p><span class="vc-msg-b">Copia</span></div>
+</div></div></div></div>
+          <div class="prodotto-info">
+            <div class="prodotto-testa">
+              <div><h2 class="prodotto-nome">CRM commerciale</h2><p class="prodotto-sotto">Dal primo contatto alla firma</p></div>
+              <p class="pillola">Strumento · JavaScript</p>
+            </div>
+            <p class="prodotto-cosa">Segue ogni potenziale cliente: a che punto è, la prossima cosa da fare e la scadenza. Prepara i messaggi e importa gli elenchi in CSV.</p>
+            <ul class="prodotto-per">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Chi vende e deve ricordarsi chi richiamare</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Niente server e niente abbonamento: i dati restano sul tuo computer</li>
+            </ul>
+            <div class="prodotto-link"><a class="prodotto-vai" href="https://wa.me/393922127087" target="_blank" rel="noopener">Chiedimi una demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="prodotto prodotto-grande prodotto-rovescio" id="recensioni">
+          <div class="prodotto-vista prodotto-vista-vt" data-scopri><div class="vt vt-rec" data-vetrina="rec" aria-hidden="true"><div class="vt-in">
+  <div class="vr-link"><p class="vr-campo"><span class="vr-k">Link della scheda</span><span class="vr-scritto">maps.app.goo.gl/bar-centrale</span></p><span class="vr-bott">Crea il codice</span></div>
+  <div class="vr-foglio">
+    <p class="vr-chi">Bar Centrale</p>
+    <p class="vr-tit">Ti è <em>piaciuto?</em></p>
+    <p class="vr-sotto">Lasciaci una recensione</p>
+    <div class="vr-qr"><svg viewBox="-2 -2 33 33" shape-rendering="crispEdges"><rect x="-2" y="-2" width="33" height="33" fill="#fff"/><path d="M0 0h7v1h-7zM11 0h1v1h-1zM13 0h1v1h-1zM15 0h1v1h-1zM17 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h2v1h-2zM12 1h6v1h-6zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h2v1h-2zM13 2h1v1h-1zM16 2h1v1h-1zM18 2h3v1h-3zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM18 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h1v1h-1zM15 5h4v1h-4zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h2v1h-2zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM11 8h2v1h-2zM17 8h1v1h-1zM22 8h5v1h-5zM0 9h3v1h-3zM4 9h1v1h-1zM8 9h1v1h-1zM12 9h3v1h-3zM16 9h9v1h-9zM28 9h1v1h-1zM0 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h3v1h-3zM17 10h1v1h-1zM0 11h1v1h-1zM3 11h2v1h-2zM8 11h2v1h-2zM13 11h1v1h-1zM15 11h2v1h-2zM20 11h1v1h-1zM24 11h2v1h-2zM27 11h1v1h-1zM0 12h4v1h-4zM6 12h1v1h-1zM8 12h3v1h-3zM12 12h1v1h-1zM14 12h4v1h-4zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h4v1h-4zM7 13h1v1h-1zM11 13h2v1h-2zM16 13h9v1h-9zM28 13h1v1h-1zM0 14h2v1h-2zM3 14h1v1h-1zM5 14h2v1h-2zM9 14h2v1h-2zM12 14h1v1h-1zM15 14h1v1h-1zM20 14h1v1h-1zM25 14h2v1h-2zM2 15h1v1h-1zM5 15h1v1h-1zM7 15h2v1h-2zM11 15h1v1h-1zM14 15h3v1h-3zM22 15h1v1h-1zM24 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM15 16h4v1h-4zM23 16h1v1h-1zM25 16h2v1h-2zM0 17h2v1h-2zM3 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM10 17h2v1h-2zM13 17h2v1h-2zM16 17h5v1h-5zM22 17h3v1h-3zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h5v1h-5zM13 18h5v1h-5zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM0 19h1v1h-1zM3 19h2v1h-2zM7 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM21 19h3v1h-3zM27 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM6 20h2v1h-2zM9 20h3v1h-3zM14 20h1v1h-1zM17 20h1v1h-1zM20 20h5v1h-5zM26 20h3v1h-3zM8 21h1v1h-1zM11 21h2v1h-2zM16 21h1v1h-1zM19 21h2v1h-2zM24 21h5v1h-5zM0 22h7v1h-7zM10 22h1v1h-1zM15 22h1v1h-1zM18 22h3v1h-3zM22 22h1v1h-1zM24 22h3v1h-3zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h2v1h-2zM14 23h3v1h-3zM18 23h3v1h-3zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h2v1h-2zM13 25h2v1h-2zM16 25h1v1h-1zM19 25h2v1h-2zM25 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h3v1h-3zM12 26h7v1h-7zM21 26h7v1h-7zM0 27h1v1h-1zM6 27h1v1h-1zM10 27h3v1h-3zM16 27h1v1h-1zM18 27h3v1h-3zM22 27h1v1h-1zM24 27h2v1h-2zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM17 28h1v1h-1zM19 28h1v1h-1zM22 28h5v1h-5z"/></svg><span class="vr-scan"></span></div>
+    <p class="vr-nota">Inquadra con la fotocamera</p>
+  </div>
+  <div class="vr-tel"><div class="vr-schermo">
+    <p class="vr-tel-chi">Bar Centrale</p><p class="vr-tel-k">Scrivi una recensione</p>
+    <div class="vr-stelle"><span class="vr-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg></b></span><span class="vr-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg></b></span><span class="vr-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg></b></span><span class="vr-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg></b></span><span class="vr-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></svg></b></span></div>
+    <p class="vr-testo"><span class="vr-scritto2">Caffè ottimo e servizio veloce. Tornerò!</span></p>
+    <span class="vr-pubblica">Pubblica</span>
+    <p class="vr-grazie"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></b>Grazie!</p>
+  </div></div>
+</div></div></div>
+          <div class="prodotto-info">
+            <div class="prodotto-testa">
+              <div><h2 class="prodotto-nome">Recensioni e QR</h2><p class="prodotto-sotto">La recensione a un passo dal cliente</p></div>
+              <p class="pillola">Strumento · JavaScript</p>
+            </div>
+            <p class="prodotto-cosa">Dal link della scheda su Google Maps ricava quello che apre subito la finestra della recensione e ne crea il codice QR. Poi stampa i fogli A4 da tagliare per l'espositore sul banco.</p>
+            <ul class="prodotto-per">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Negozi, bar, studi e strutture per le vacanze</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Il cliente inquadra il codice e trova già le stelle</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Codice QR scritto da me, controllato su 24 casi</li>
+            </ul>
+            <div class="prodotto-link"><a class="prodotto-vai" href="https://wa.me/393922127087" target="_blank" rel="noopener">Chiedimi una demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7m0 0H8m9 0v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </article>
 
@@ -239,7 +348,7 @@
           <p class="piede-nome">Simone Torregrossa</p>
           <div class="piede-col"><span class="foot-k">Menu</span><a href="../">Home</a><a href="../servizi/">Servizi</a><a href="../prodotti/">Prodotti</a><a href="../chi-sono/">Chi sono</a><a href="../blog/">Blog</a></div>
           <div class="piede-col"><span class="foot-k">Servizi</span><a href="../gestionale-su-misura/">Gestionale su misura</a><a href="../automazioni-whatsapp/">Automazioni WhatsApp</a><a href="../sistema-prenotazione-online/">Prenotazioni online</a><a href="../case-vacanze/">Case vacanze e B&amp;B</a></div>
-          <div class="piede-col"><span class="foot-k">Social</span><a href="https://www.linkedin.com/in/simonetorregrossa1234" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/simonetorregrossapa-maker" target="_blank" rel="noopener">GitHub</a></div>
+          <div class="piede-col"><span class="foot-k">Social</span><a href="https://www.linkedin.com/in/simonetorregrossa1234" target="_blank" rel="noopener">LinkedIn</a></div>
           <div class="piede-col"><span class="foot-k">Contatto</span><a href="https://wa.me/393922127087" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:simone.torregrossa.pa@gmail.com">Email</a></div>
         </div>
         <p class="piede-basso"><span>2026 © Simone Torregrossa</span><span>Sviluppatore software e automazioni</span><span>Da remoto, in tutta Italia</span></p>
@@ -250,8 +359,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="../servizi.js?v=20261216b" defer></script>
-  <script src="../comune.js?v=20261216b" defer></script>
-  <script src="../pagine.js?v=20261216b" defer></script>
+  <script src="../servizi.js?v=20261218a" defer></script>
+  <script src="../comune.js?v=20261218a" defer></script>
+  <script src="../vetrine.js?v=20261218a" defer></script>
+  <script src="../pagine.js?v=20261218a" defer></script>
 </body>
 </html>

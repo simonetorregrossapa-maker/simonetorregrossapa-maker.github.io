@@ -304,30 +304,7 @@ em { font-style: italic; }
 .avvisi li::before { content: ""; position: absolute; left: 2.1cqw; top: 50%; width: 1.3cqw; height: 1.3cqw; margin-top: -0.65cqw; border-radius: 50%; background: var(--verde-ok); }
 .avvisi b { font-weight: 600; }
 
-/* Il terminale del montaggio video */
-.scena-terminale { background: #0e1420; }
-.terminale {
-  margin: 0; height: 100%; padding: 6cqw 6.5cqw; color: #c3cbd8;
-  font: 400 clamp(10.5px, 2.5cqw, 16px)/1.9 var(--mono); white-space: pre-wrap;
-}
-.t-riga { display: block; }
-.t-cmd { color: #fff; }
-.t-cmd b { color: #8ea8ff; font-weight: 500; }
-.t-ok { color: #3ccf8e; }
-
-/* La dashboard: appunto scritto, poi la risposta con la fonte */
-.app { height: 100%; padding: 5cqw 6cqw; display: flex; flex-direction: column; gap: 2.2cqw; font-size: clamp(10.5px, 2.3cqw, 15px); }
-.app-campo { padding: 2cqw 2.6cqw; border-radius: 1.8cqw; background: var(--bg); border: 1px solid var(--line-2); color: var(--ink); white-space: nowrap; overflow: hidden; }
-.app-scritto { display: inline-block; }
-.app-domanda { margin-top: 2cqw; }
-.app-scheda {
-  align-self: flex-start; min-width: 52%; padding: 2.2cqw 2.8cqw; border-radius: 1.8cqw; background: var(--bg);
-  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 16px 30px -18px rgba(16, 24, 40, 0.35);
-}
-.app-tipo { font: 500 0.78em/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--blu); }
-.app-cosa { margin-top: 0.3em; font-weight: 600; color: var(--ink); }
-.app-quando, .app-fonte { margin-top: 0.2em; color: var(--ink-3); font-size: 0.9em; }
-.app-risposta { border: 1px solid #c9d6fb; }
+/* Montaggio video e dashboard: le vetrine animate stanno in vetrine.css */
 
 /* Il dettaglio del lavoro scelto, sotto la finestra */
 .dettaglio { grid-area: dettaglio; padding-top: 26px; }

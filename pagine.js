@@ -72,24 +72,6 @@
     listaAree.classList.add("is-viva");
   }
 
-  /* ---------- Prodotti: la mini app si scrive, il terminale stampa le righe ---------- */
-  if (!riduci && "IntersectionObserver" in window) {
-    var scene = document.querySelectorAll(".prodotto-vista-app, .prodotto-vista-term");
-    var vista = new IntersectionObserver(function (v) {
-      v.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("is-in"); vista.unobserve(x.target); } });
-    }, { threshold: 0.45 });
-    scene.forEach(function (sc) {
-      var pezzi = sc.querySelectorAll(".mini-scritto, .mini-scheda, .mt-riga");
-      var t = 300;
-      pezzi.forEach(function (p) {
-        p.style.setProperty("--d", t + "ms");
-        t += p.classList.contains("mini-scritto") ? 1200 : (p.classList.contains("mt-riga") ? 380 : 450);
-      });
-      sc.classList.add("is-anima");
-      vista.observe(sc);
-    });
-  }
-
   var gsap = window.gsap, ST = window.ScrollTrigger;
   if (riduci || !gsap || !ST) return;
   gsap.registerPlugin(ST);
