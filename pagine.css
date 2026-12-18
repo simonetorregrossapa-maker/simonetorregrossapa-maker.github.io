@@ -380,7 +380,9 @@
    Uno strato dietro il contenuto, fermo sullo schermo mentre la sezione scorre: una griglia a quadretti
    che scorre piano e due luci blu che la attraversano. Solo transform; si ferma quando la sezione esce
    dallo schermo, e con il movimento ridotto resta ferma. */
-.scuro-vivo { isolation: isolate; background: #000; }
+/* Un solo fondo per le tre sezioni nere, così la luce passa da una all'altra senza tagli */
+.scuro-fondo { position: relative; isolation: isolate; background: #000; color: #fff; margin-top: calc(-1 * var(--raggio-pannello)); border-radius: var(--raggio-pannello) var(--raggio-pannello) 0 0; }
+.scuro-fondo > .scuro { background: transparent; }
 .sv { position: absolute; inset: 0; z-index: -1; overflow: hidden; overflow: clip; border-radius: inherit; pointer-events: none; }
 .sv-fisso { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; }
 .sv-fisso > * { position: absolute; display: block; }
