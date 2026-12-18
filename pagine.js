@@ -7,6 +7,14 @@
   var riduci = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var computer = window.matchMedia("(min-width: 861px)").matches;
 
+  /* ---------- Servizi: lo sfondo blu che si muove si ferma quando la sezione non si vede ---------- */
+  if ("IntersectionObserver" in window) {
+    var sv = new IntersectionObserver(function (v) {
+      v.forEach(function (x) { x.target.classList.toggle("is-ferma", !x.isIntersecting); });
+    });
+    document.querySelectorAll(".sv").forEach(function (el) { el.classList.add("is-ferma"); sv.observe(el); });
+  }
+
   /* ---------- Blog: i filtri per argomento (funzionano anche senza GSAP) ---------- */
   var filtri = document.querySelectorAll(".filtro");
   if (filtri.length) {

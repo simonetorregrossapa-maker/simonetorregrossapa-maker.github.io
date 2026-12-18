@@ -38,8 +38,8 @@
   transition: opacity 400ms ease;
 }
 .area:first-child { border-top: 0; padding-top: 0; min-height: 70vh; justify-content: flex-start; }
-.aree-lista.is-viva .area:not(.is-attiva) { opacity: 0.36; }
-.area-n { font: 500 14.5px/1 var(--mono); letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.42); }
+.aree-lista.is-viva .area:not(.is-attiva) { opacity: 0.45; }
+.area-n { font: 500 14.5px/1 var(--mono); letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.6); }
 .area-n span { color: var(--blu-chiaro); }
 .area-nome {
   margin-top: 16px; font-family: var(--serif); font-weight: 400; font-size: clamp(56px, 6.2vw, 104px);
@@ -51,9 +51,9 @@
 .area-cosa { max-width: 40ch; font-size: clamp(19px, 1.45vw, 22px); line-height: 1.5; font-weight: 500; color: rgba(255, 255, 255, 0.92); }
 .area-voci {
   margin-top: 30px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px;
-  list-style: none; padding: 0; font-size: 17.5px; line-height: 1.4; color: rgba(255, 255, 255, 0.68);
+  list-style: none; padding: 0; font-size: 17.5px; line-height: 1.4; color: rgba(255, 255, 255, 0.88);
 }
-.area-voci li { padding: 13px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+.area-voci li { padding: 13px 0; border-top: 1px solid rgba(255, 255, 255, 0.16); }
 .area-vai {
   align-self: flex-start;
   display: inline-flex; align-items: center; gap: 10px; min-height: 50px; margin-top: 34px; padding: 0 22px; border-radius: 999px;
@@ -86,7 +86,7 @@
 .schermo-segni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .segno {
   padding: 9px 14px; border-radius: 999px; font: 500 13.5px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.5); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.74); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
   transition: background-color 300ms ease, color 300ms ease, box-shadow 300ms ease;
 }
 .segno.is-on { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px #fff; }
@@ -112,10 +112,10 @@
 }
 
 /* ---------- Servizi: il flusso a fasi (armonia: "workflow") ---------- */
-.flusso { padding: clamp(40px, 5vw, 72px) 0 clamp(80px, 10vw, 130px); overflow: hidden; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.flusso { padding: clamp(40px, 5vw, 72px) 0 clamp(80px, 10vw, 130px); overflow: hidden; overflow: clip; border-top: 1px solid rgba(255, 255, 255, 0.12); }
 .flusso-fasi {
   display: flex; gap: clamp(28px, 6vw, 120px); margin-top: clamp(32px, 4vw, 56px); white-space: nowrap;
-  font-family: var(--serif); font-size: clamp(28px, 3.4vw, 52px); line-height: 1; color: rgba(255, 255, 255, 0.34);
+  font-family: var(--serif); font-size: clamp(28px, 3.4vw, 52px); line-height: 1; color: rgba(255, 255, 255, 0.42);
 }
 .flusso-fasi li { transition: color 400ms ease; }
 .flusso-fasi li.is-on { color: #fff; }
@@ -127,7 +127,7 @@
 .flusso-binario::-webkit-scrollbar { display: none; }
 .flusso-pista { display: flex; gap: clamp(20px, 3vw, 44px); width: max-content; padding: clamp(24px, 3vw, 40px) var(--gutter) 8px; }
 .fase { width: clamp(270px, 27vw, 380px); flex: none; margin-top: calc(var(--k) * clamp(18px, 3vw, 48px)); }
-.fase-n { font: 500 12.5px/1 var(--mono); color: rgba(255, 255, 255, 0.55); letter-spacing: 0.06em; }
+.fase-n { font: 500 12.5px/1 var(--mono); color: rgba(255, 255, 255, 0.68); letter-spacing: 0.06em; }
 .fase h3 { margin-top: 10px; font-size: 21.5px; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
 .fase-barra { position: relative; height: 34px; margin: 18px 0 20px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
 .fase-barra i { position: absolute; inset: 0; border-radius: inherit; background: var(--blu); transform-origin: 0 50%; }
@@ -139,7 +139,7 @@
   position: absolute; left: 5px; top: 5px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
   background: var(--ink); color: #fff; font: 600 9.5px/1 var(--sans); letter-spacing: 0.02em;
 }
-.fase p:last-child { max-width: 36ch; color: rgba(255, 255, 255, 0.66); font-size: 18px; line-height: 1.6; }
+.fase p:last-child { max-width: 36ch; color: rgba(255, 255, 255, 0.84); font-size: 18px; line-height: 1.6; }
 /* Col movimento (pagine.js): la pista scorre di lato, le barre si riempiono una dopo l'altra */
 .flusso.is-viva .flusso-binario { overflow: visible; }
 .flusso.is-viva .flusso-palco { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; }
@@ -375,3 +375,30 @@
 /* Le liste numerate delle pagine nuove: i numeri li scrivo io */
 .flusso-fasi, .flusso-pista, .principi { list-style: none; margin: 0; padding-left: 0; }
 .flusso-pista { padding: clamp(24px, 3vw, 40px) var(--gutter) 8px; }
+
+/* ---------- Servizi: lo sfondo blu che si muove (18/12, versione A su nero, scelta da Simone) ----------
+   Uno strato dietro il contenuto, fermo sullo schermo mentre la sezione scorre: una griglia a quadretti
+   che scorre piano e due luci blu che la attraversano. Solo transform; si ferma quando la sezione esce
+   dallo schermo, e con il movimento ridotto resta ferma. */
+.scuro-vivo { isolation: isolate; background: #000; }
+.sv { position: absolute; inset: 0; z-index: -1; overflow: hidden; overflow: clip; border-radius: inherit; pointer-events: none; }
+.sv-fisso { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; }
+.sv-fisso > * { position: absolute; display: block; }
+.sv-griglia {
+  inset: -56px;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.3) 1.2px, transparent 1.7px),
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px; background-position: -0.5px -0.5px, 0 0, 0 0;
+  -webkit-mask-image: radial-gradient(ellipse 80% 75% at 50% 45%, #000 25%, transparent 85%); mask-image: radial-gradient(ellipse 80% 75% at 50% 45%, #000 25%, transparent 85%);
+  animation: sv-scorri 12s linear infinite;
+}
+@keyframes sv-scorri { to { transform: translate3d(56px, 56px, 0); } }
+.sv-luce { width: 64vmax; aspect-ratio: 1; border-radius: 50%; will-change: transform; }
+.sv-l1 { left: -22vmax; top: -30vmax; background: radial-gradient(closest-side, rgba(36, 83, 230, 0.6), rgba(36, 83, 230, 0)); animation: sv-gira-1 16s ease-in-out infinite alternate; }
+.sv-l2 { right: -26vmax; bottom: -32vmax; background: radial-gradient(closest-side, rgba(70, 110, 255, 0.35), rgba(70, 110, 255, 0)); animation: sv-gira-2 20s ease-in-out infinite alternate; }
+@keyframes sv-gira-1 { to { transform: translate3d(48vw, 38vh, 0) scale(1.15); } }
+@keyframes sv-gira-2 { to { transform: translate3d(-52vw, -34vh, 0) scale(0.9); } }
+.sv.is-ferma * { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .sv * { animation: none; } }
