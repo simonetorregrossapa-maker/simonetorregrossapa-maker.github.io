@@ -398,6 +398,7 @@ em { font-style: italic; }
 .hero-corner { grid-row: 1; padding: 0 var(--gutter) 30px; align-self: end; }
 .hero-arrow { color: var(--ink); margin-bottom: 18px; }
 .hero-role { font-size: clamp(22px, 2.4vw, 36px); line-height: 1.15; letter-spacing: -0.025em; font-weight: 500; }
+.hero-frase { margin-top: 14px; max-width: 30ch; color: var(--ink-2); font-size: clamp(17px, 1.35vw, 20.5px); line-height: 1.4; text-wrap: pretty; }
 .hero-side {
   position: absolute; right: var(--gutter); top: 50%; transform: translateY(-50%);
   text-align: right; display: grid; gap: 6px; color: var(--ink-2); font-size: 18px;
